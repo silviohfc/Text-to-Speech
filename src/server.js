@@ -18,6 +18,6 @@ nunjucks.configure('src/app/views', {
     express: server
 })
 
-server.listen(5000, () => {
+server.listen(3333, () => {
     console.log('Server is running')
 })
