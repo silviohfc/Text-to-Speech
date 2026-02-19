@@ -4,6 +4,7 @@ const routes = require('./routes')
 const cors = require('cors')
 
 const db = require('./config/database')
+const PORT = 3333
 
 const server = express()
 
@@ -18,6 +19,6 @@ nunjucks.configure('src/app/views', {
     express: server
 })
 
-server.listen(3333, () => {
+server.listen(PORT, () => {
     console.log('Server is running')
 })
